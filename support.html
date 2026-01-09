@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soporte - Tarot Místico</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Lora:ital,wght@0,400;0,500;1,400&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --primary: #6366f1;
+            --secondary: #a855f7;
+            --accent: #f59e0b;
+            --bg-dark: #0f0a1f;
+            --bg-card: rgba(99, 102, 241, 0.1);
+            --text: #e2e8f0;
+            --text-muted: #94a3b8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Lora', serif;
+            background: var(--bg-dark);
+            background-image:
+                radial-gradient(ellipse at top, rgba(99, 102, 241, 0.15) 0%, transparent 50%),
+                radial-gradient(ellipse at bottom, rgba(168, 85, 247, 0.1) 0%, transparent 50%);
+            color: var(--text);
+            min-height: 100vh;
+            line-height: 1.8;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .logo {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            font-family: 'Cinzel', serif;
+            font-size: 2rem;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .card {
+            background: var(--bg-card);
+            border: 1px solid rgba(99, 102, 241, 0.2);
+            border-radius: 20px;
+            padding: 40px;
+            backdrop-filter: blur(10px);
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            font-family: 'Cinzel', serif;
+            color: var(--accent);
+            margin-bottom: 20px;
+            font-size: 1.3rem;
+        }
+
+        p {
+            margin-bottom: 15px;
+        }
+
+        .contact-method {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 20px;
+            background: rgba(99, 102, 241, 0.15);
+            border-radius: 12px;
+            margin-bottom: 15px;
+            transition: transform 0.3s;
+        }
+
+        .contact-method:hover {
+            transform: translateX(5px);
+        }
+
+        .contact-icon {
+            font-size: 30px;
+        }
+
+        .contact-info h3 {
+            font-family: 'Cinzel', serif;
+            color: var(--primary);
+            font-size: 1.1rem;
+        }
+
+        .contact-info a {
+            color: var(--text);
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+            color: var(--accent);
+        }
+
+        .faq-item {
+            margin-bottom: 25px;
+            padding-bottom: 25px;
+            border-bottom: 1px solid rgba(99, 102, 241, 0.2);
+        }
+
+        .faq-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .faq-question {
+            font-family: 'Cinzel', serif;
+            color: var(--primary);
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 20px;
+            color: var(--text-muted);
+            text-decoration: none;
+        }
+
+        .back-link:hover {
+            color: var(--accent);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">💫</div>
+            <h1>Soporte</h1>
+        </header>
+
+        <div class="card">
+            <h2>📬 Contáctanos</h2>
+            <p>¿Tienes preguntas, sugerencias o necesitas ayuda? Estamos aquí para ti.</p>
+
+            <div class="contact-method">
+                <span class="contact-icon">📧</span>
+                <div class="contact-info">
+                    <h3>Email</h3>
+                    <a href="mailto:nacho639@gmail.com">nacho639@gmail.com</a>
+                </div>
+            </div>
+
+            <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 20px;">
+                Respondemos normalmente en 24-48 horas. ✨
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>❓ Preguntas Frecuentes</h2>
+
+            <div class="faq-item">
+                <div class="faq-question">¿La app es gratuita?</div>
+                <p>Sí, Tarot Místico es completamente gratuita. Disfruta de lecturas del tarot sin costo alguno.</p>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">¿Mis lecturas se guardan?</div>
+                <p>Sí, tu historial de lecturas se guarda localmente en tu dispositivo. Puedes acceder a ellas en
+                    cualquier momento desde la sección de Historial.</p>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">¿Necesito conexión a internet?</div>
+                <p>La app funciona sin conexión a internet. Todas las cartas e interpretaciones están disponibles
+                    offline.</p>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">¿Cómo puedo borrar mi historial?</div>
+                <p>Puedes borrar tu historial desde la configuración de la app, o eliminando y reinstalando la
+                    aplicación.</p>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">¿Las lecturas son reales?</div>
+                <p>Tarot Místico ofrece lecturas para entretenimiento y reflexión personal. Las interpretaciones están
+                    basadas en el simbolismo tradicional del tarot.</p>
+            </div>
+        </div>
+
+        <a href="index.html" class="back-link">← Volver al inicio</a>
+    </div>
+</body>
+
+</html>
